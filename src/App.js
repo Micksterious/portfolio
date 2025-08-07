@@ -1,23 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import Footer from "./components/Footer";
+import NavBar from "./components/NavBar";
+import About from "./pages/About";
+import Projects from "./pages/Projects";
+import Resume from "./pages/Resume";
+import Contact from "./pages/Contact";
+import { Routes, Route } from "react-router-dom";
 
 function App() {
   return (
     <div className="App">
+      <NavBar />
+
+      <Routes>
+        <Route path="/about" element={<About />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/resume" element={<Resume />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+        <h1>
+          Hello World!, <br /> I'm Michelangelo Javier
+        </h1>
+        <h2>
+          Full-Stack Software Developer | Lifelong Learner | Cyber-Security
+          Enthusiast
+        </h2>
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          I love building sucure, user-focused and friendly web apps - and I'm
+          Enthusic about learning aboutt etchical hacking, digital forensics,
+          and secure systems.
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
       </header>
+      <Footer />
     </div>
   );
 }

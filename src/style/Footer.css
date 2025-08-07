@@ -1,0 +1,27 @@
+.App-footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+.App-footer p {
+  margin: 0.5rem 0;
+}
+
+.Footer-link {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.Footer-link:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}

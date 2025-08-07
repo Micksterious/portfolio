@@ -1,0 +1,51 @@
+/* NavBar.css */
+.NavBar {
+  background-color: #282c34;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.Nav-logo {
+  font-size: 2rem;
+  font-weight: 800;
+  color: white;
+  text-decoration: none;
+  margin-right: auto;    
+}
+
+.Nav-logo:hover {
+  color: #61dafb;
+}
+
+
+.Nav-link {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 1rem;
+  transition: color 0.2s ease;
+}
+
+.Nav-link:hover {
+  color: #ffffff;
+}
+
+.Nav-link.active {
+  color: #ffffff;         
+  border-bottom: 2px solid #ffffff; 
+}
+.Nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;  /* Spacing between links */
+  margin: 0;
+  padding: 0;
+}
+
+.Nav-links li {
+  margin: 0;
+}
+
